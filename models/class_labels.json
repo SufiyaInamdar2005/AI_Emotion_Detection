@@ -1,0 +1,29 @@
+{
+  "fer2013_classes": [
+    "Angry",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Sad",
+    "Surprised",
+    "Neutral"
+  ],
+  "primary_5_classes": [
+    "Happy",
+    "Sad",
+    "Angry",
+    "Surprised",
+    "Neutral"
+  ],
+  "ferplus_onnx_classes": [
+    "Neutral",
+    "Happy",
+    "Surprised",
+    "Sad",
+    "Angry",
+    "Disgust",
+    "Fear",
+    "Contempt"
+  ],
+  "note": "Overwritten with the exact trained class_names list when `python train.py` completes."
+}
