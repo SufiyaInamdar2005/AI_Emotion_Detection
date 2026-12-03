@@ -1,0 +1,11 @@
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+outputs/
+tests/
+*.h5
+*.onnx
