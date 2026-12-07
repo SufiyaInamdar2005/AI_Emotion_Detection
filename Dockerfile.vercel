@@ -15,8 +15,9 @@ RUN pip install --upgrade pip && pip install -r requirements-deploy.txt
 
 COPY . .
 
-# Pre-fetch the Apache-2.0 ONNX FER+ model weights during image build
-RUN python -c "from modules.emotion_classifier import EmotionClassifier; ok, msg = EmotionClassifier.ensure_pretrained_onnx(); print(msg); assert ok, msg"
+# Pre-fetch OpenCV DNN face detector & Apache-2.0 ONNX FER+ weights during image build
+RUN python -c "from modules.face_detector import FaceDetector; ok, msg = FaceDetector.ensure_dnn_weights(); print(msg); assert ok, msg" && \
+    python -c "from modules.emotion_classifier import EmotionClassifier; ok, msg = EmotionClassifier.ensure_pretrained_onnx(); print(msg); assert ok, msg"
 
 EXPOSE 80
 

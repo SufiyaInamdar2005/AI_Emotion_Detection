@@ -9,3 +9,4 @@ outputs/
 tests/
 *.h5
 *.onnx
+*.caffemodel
